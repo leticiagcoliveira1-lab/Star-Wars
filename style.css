@@ -1,0 +1,108 @@
+body {
+    /* Define uma imagem como plano de fundo */
+    background-image: url(img/space.jpg);
+    /* Faz a imagem ocupar todo o espaço da tela */
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+#cabecalho { 
+    background-image: url(img/header.jpg);
+     /* Faz a imagem ocupar todo o espaço da DIV #cabecalho */
+    background-repeat: no-repeat;
+    background-size: 100%;
+    /* Centralize a imagem verticalmente */
+    background-position-y: center;
+    /* Define a altura do cabecalho */
+    height: 220px;
+}
+#menu ul {
+    margin: 0%;
+    padding-left: 0;
+}
+#menu ul li {
+    /* Remove a bolotinha da lista */
+    list-style-type: none;
+    background-color: black;
+    /* Faz os itens da lista ficarem lado-a-lado*/
+    float: left;
+    /* Como temos 5 itens, faz cada item ocupar 10% de largura do menu, totalizando 100% */
+    width: 20%;
+    /* Aumenta o espaçamento vertical dos itens de menu */
+    padding: 5px 0;
+}
+#menu ul li:hover {
+    /* Altere a cor de fundo ao passar o mouse sob o item de menu */
+    background-color: #424241;
+    /* Adicione efeito de transição durante a troca de cor de fundo do item de menu */
+    transition: background-color 1s;
+}
+#menu ul li a {
+  /* Altera a cor dos links para amarelo */
+  color: gold;
+  /* Remove o sublinhado */
+  text-decoration: none;
+  /* Aumente o tamanho da fonte */
+  font-size: 20px;
+  /* Torne o link clicável em qualquer espaço dentro do
+  item do menu */
+  display: block;
+}
+
+#artigo {
+    /* Aumenta o espaçamento do texto entre as laterais dp #site */
+    padding-right: 25px;
+    padding-left: 25px;
+
+}
+#imagens {
+    padding-bottom: 25px;
+}
+#imagens img {
+    /* Diminui a largura das imagens para 30% da largura para cada,
+    totalizando 90% da largura total da DIV #site */
+    width: 30%;
+    /*Alinha as imagens verticalmente */
+    vertical-align: middle;
+}
+#imagens a {
+    /* Aumenta o espaçamento horizontal entre as fotos */
+    padding-right: 25px;
+}
+#imagens a:last-child {
+    /* Remove o espaçamento á direita da última imagem */
+    padding-right: 0;
+}
+#site {
+     /* Ocupa 50% de largura da tela */
+    width: 50%;
+     /* Centralize a DIV no meio da página */
+    text-align: center;
+    margin: 0 auto;
+    /* Altere a cor de fundo */
+    background-color: black;
+    /* Alterar a cor da fonte */
+    color: white;
+}
+ #zoom-texto {
+            /*  Alinha a caixa de zoom no texto á direita da DIV ARTIGO. */
+            text-align: right;
+            /* Cria entre os botões de zoom e a imagem de título. */
+            margin-bottom: 25px
+        }
+        button {
+            /* Altera a cor de fundo para branco e a borda para amarelo. */
+            background-color:rgb(0, 0, 0);
+            border: 3px solid gold;
+            /* Altere a cor do botão  (A+, A-) */
+            color: goldenrod;
+            /* Deixe o botão redondo. */
+            border-radius: 80%;
+            /* Aumenta o espaçamento (largura e altura) do botão (A+, A-) */
+            padding: 6px;
+            /* Define uma altura miníma de botão. */
+            min-width: 34px;
+        }
+        button:hover {
+            /* Altere o ícone do ponteiro do mouse */
+            cursor:pointer;
+        }
